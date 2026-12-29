@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Five-Star Technology | Welcome
+  </title>
+  <style>
+   :root {
+    color-scheme:dark;
+    --red:#f10d0d;
+    --ink:#242424;
+    --panel:#444;
+    --text:#f5f5f5
+}
+
+* {
+    box-sizing:border-box
+}
+
+html {
+    font-family:Arial,Helvetica,sans-serif
+}
+
+body {
+    margin:0;
+    background:#303030;
+    color:var(--text)
+}
+
+a {
+    color:#fff;
+    text-decoration:underline;
+    text-underline-offset:3px
+}
+
+a:hover,a:focus-visible {
+    color:#ffaaaa
+}
+
+a:focus-visible {
+    outline:2px solid white;
+    outline-offset:4px
+}
+
+.site {
+    max-width:1440px;
+    margin:auto;
+    min-height:100vh
+}
+
+.brand {
+    background:#303030;
+    text-align:center;
+    padding:12px 16px 8px
+}
+
+.brand h1 {
+    margin:0;
+    font-size:clamp(2rem,5.2vw,4.2rem);
+    line-height:1.1;
+    text-transform:uppercase;
+    letter-spacing:.02em
+}
+
+.brand strong {
+    color:var(--red)
+}
+
+.tagline {
+    border-top:8px solid #a10b00;
+    background:linear-gradient(110deg,#555,#9b5b43,#555);
+    text-align:center;
+    padding:15px 12px;
+    font-size:clamp(.9rem,2vw,1.3rem);
+    font-weight:bold;
+    text-transform:uppercase;
+    letter-spacing:.06em
+}
+
+.layout {
+    display:grid;
+    grid-template-columns:minmax(165px,19%) minmax(0,1fr) minmax(165px,19%);
+    min-height:65vh;
+    background:linear-gradient(135deg,rgba(70,70,70,.94),rgba(125,91,79,.86),rgba(70,70,70,.94))
+}
+
+.nav {
+    padding:25px 14px;
+    background:rgba(35,35,35,.4)
+}
+
+.nav h2 {
+    font-size:1rem;
+    font-weight:normal;
+    text-align:center;
+    margin:0 0 14px
+}
+
+.nav a {
+    display:block;
+    text-align:center;
+    margin:0 0 13px;
+    line-height:1.3;
+    font-variant:small-caps
+}
+
+.main {
+    padding:28px clamp(18px,3vw,48px);
+    background:rgba(255,255,255,.06)
+}
+
+.main h2 {
+    font-size:clamp(1.4rem,2.5vw,2rem);
+    margin:0 0 22px
+}
+
+.main p {
+    font-size:1rem;
+    line-height:1.65;
+    max-width:75ch
+}
+
+.footer {
+    text-align:center;
+    padding:18px;
+    color:#ccc;
+    font-size:.85rem
+}
+
+@media(max-width:800px) {
+    .layout {
+    grid-template-columns:1fr
+}
+
+.main {
+    grid-row:1
+}
+
+.nav {
+    padding:20px
+}
+
+.nav a {
+    display:inline-block;
+    margin:7px 10px;
+    padding:8px 10px;
+    border:1px solid #999;
+    border-radius:5px;
+    text-decoration:none
+}
+
+.nav h2 {
+    text-align:left
+}
+
+.brand h1 {
+    font-size:clamp(1.8rem,7vw,3.4rem)
+}
+}
+
+@media(max-width:480px) {
+    .brand h1 span {
+    display:block
+}
+
+.main {
+    padding:24px 18px
+}
+
+.nav a {
+    display:block;
+    text-align:left;
+    margin:8px 0
+}
+
+.tagline {
+    font-size:.85rem
+}
+}
+
+.original-header {
+    display:block;
+    width:100%;
+    height:auto
+}
+
+.layout {
+    background-image:linear-gradient(rgba(60,60,60,.12),rgba(60,60,60,.12)),url("Images/mainpg.png");
+    background-size:auto,580px auto;
+    background-repeat:repeat
+}
+
+.main {
+    background:rgba(35,35,35,.30)
+}
+
+.nav {
+    background:rgba(40,40,40,.50)
+}
+
+@media(max-width:800px) {
+    .layout {
+    background-size:auto,440px auto
+}
+
+.main {
+    background:rgba(30,30,30,.68)
+}
+}
+
+@media(max-width:480px) {
+    .original-header {
+    min-height:85px;
+    object-fit:cover;
+    object-position:center
+}
+}
+
+.main {
+    min-height:620px;
+    padding:18px
+}
+
+.main iframe {
+    display:block;
+    width:100%;
+    height:620px;
+    border:0;
+    background:transparent
+}
+
+@media(max-width:800px) {
+    .main {
+    min-height:500px;
+    padding:14px
+}
+
+.main iframe {
+    height:500px
+}
+}
+
+.main {
+    background:none!important
+}
+
+.main iframe {
+    background:transparent!important
+}
+  
+
+/* Two independent mobile dropdowns below the logo. */
+.mobile-nav {
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .layout > nav.nav {
+        display: none;
+    }
+
+    .mobile-nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        background: #303030;
+        border-top: 3px solid #a10b00;
+        color: #fff;
+    }
+
+    .mobile-dropdown {
+        min-width: 0;
+        position: relative;
+    }
+
+    .mobile-dropdown + .mobile-dropdown {
+        border-left: 1px solid #666;
+    }
+
+    .mobile-dropdown summary {
+        cursor: pointer;
+        list-style: none;
+        padding: 14px 6px;
+        text-align: center;
+        font-weight: bold;
+        font-size: clamp(14px, 3.8vw, 17px);
+    }
+
+    .mobile-dropdown summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .mobile-dropdown summary::after {
+        content: ' ▾';
+    }
+
+    .mobile-dropdown[open] summary::after {
+        content: ' ▴';
+    }
+
+    .mobile-dropdown summary:focus-visible,
+    .mobile-dropdown a:focus-visible {
+        outline: 2px solid white;
+        outline-offset: -3px;
+    }
+
+    .mobile-dropdown-links {
+        position: absolute;
+        z-index: 10;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #393939;
+        box-shadow: 0 8px 16px #0007;
+    }
+
+    .mobile-dropdown a {
+        display: block;
+        padding: 12px 10px;
+        border-bottom: 1px solid #666;
+        color: white;
+        text-decoration: none;
+        overflow-wrap: anywhere;
+    }
+
+    .mobile-dropdown a:hover {
+        background: #555;
+    }
+}
+  </style>
+ </head>
+ <body>
+  <div class="site">
+   <header>
+    <img alt="Five-Star Technology. Superior service at a competitive price." class="original-header" src="Images/toplogo.png"/>
+    <nav aria-label="Mobile navigation" class="mobile-nav">
+     <details class="mobile-dropdown">
+      <summary>
+       Company Info
+      </summary>
+      <div class="mobile-dropdown-links">
+       <a href="main.htm" target="content-frame">
+        Home
+       </a>
+       <a href="Content/AboutUs.htm" target="content-frame">
+        Who Is Five-Star Technology?
+       </a>
+       <a href="Content/Testimonials.htm" target="content-frame">
+        Five-Star Customer Testimonials
+       </a>
+       <a href="Content/ContactUs.htm" target="content-frame">
+        Contact Five-Star
+       </a>
+       <a href="merch/merch_catalog" target="content-frame">
+        Order Five-Star Merchandise
+       </a>
+      </div>
+     </details>
+     <details class="mobile-dropdown">
+      <summary>
+       Services
+      </summary>
+      <div class="mobile-dropdown-links">
+       <a href="Content/CustomPC.htm" target="content-frame">
+        Custom PCs &amp; Upgrades
+       </a>
+       <a href="Content/PC-Repair.htm" target="content-frame">
+        PC Repair
+       </a>
+       <a href="Content/Web-Services.htm" target="content-frame">
+        Website Services
+       </a>
+       <a href="Content/CustomSoftware.htm" target="content-frame">
+        Software Development
+       </a>
+      </div>
+     </details>
+    </nav>
+   </header>
+   <div class="layout">
+    <nav aria-label="Company information" class="nav">
+     <h2>
+      Company Information
+     </h2>
+     <a href="main.htm" target="content-frame">
+      Home
+     </a>
+     <a href="Content/AboutUs.htm" target="content-frame">
+      Who Is Five-Star Technology?
+     </a>
+     <a href="Content/Testimonials.htm" target="content-frame">
+      Five-Star Customer Testimonials
+     </a>
+     <a href="Content/ContactUs.htm" target="content-frame">
+      Contact Five-Star
+     </a>
+     <a href="merch/merch_catalog" target="content-frame">
+      Order Five-Star Merchandise
+     </a>
+    </nav>
+    <main class="main" id="main">
+     <iframe allowtransparency="true" loading="eager" name="content-frame" src="main.htm" style="background:transparent; color-scheme:normal" title="Five-Star Technology page content">
+     </iframe>
+    </main>
+    <nav aria-label="Five-Star services" class="nav">
+     <h2>
+      Five-Star Services
+     </h2>
+     <a href="Content/CustomPC.htm" target="content-frame">
+      Custom PCs &amp; Upgrades
+     </a>
+     <a href="Content/PC-Repair.htm" target="content-frame">
+      PC Repair
+     </a>
+     <a href="Content/Web-Services.htm" target="content-frame">
+      Website Services
+     </a>
+     <a href="Content/CustomSoftware.htm" target="content-frame">
+      Software Development
+     </a>
+    </nav>
+   </div>
+   <footer class="footer">
+    Five-Star Technology
+   </footer>
+  </div>
+  <script>
+   // Clear the loaded page's own background after each same-origin navigation.
+(function () {
+  const frame = document.querySelector('iframe[name="content-frame"]');
+  if (!frame) return;
+  frame.addEventListener('load', function () {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc) return;
+      for (const el of [doc.documentElement, doc.body]) {
+        if (!el) continue;
+        el.style.setProperty('background', 'transparent', 'important');
+        el.style.setProperty('background-image', 'none', 'important');
+        el.style.setProperty('background-color', 'transparent', 'important');
+      }
+    } catch (e) {
+      console.error("Five-Star iframe background could not be changed:", e);
+    }
+  });
+})();
+  
+
+// Keep the two mobile menus independent and load pages in the center iframe.
+const dropdowns = Array.from(document.querySelectorAll('.mobile-dropdown'));
+dropdowns.forEach(function (dropdown) {
+    dropdown.addEventListener('toggle', function () {
+        if (dropdown.open) {
+            dropdowns.forEach(function (other) {
+                if (other !== dropdown) other.open = false;
+            });
+        }
+    });
+    dropdown.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            dropdown.open = false;
+            document.getElementById('main').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+    });
+});
+  </script>
+ </body>
+</html>
