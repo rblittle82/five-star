@@ -1,0 +1,65 @@
+@charset "utf-8";
+/* CSS Document */
+@font-face
+{
+font-family: Font1;
+src: url('http://www.five-startechnology.com/fonts/COPRGTL.TTF');
+}
+@font-face
+{
+font-family: Font2;
+src: url('http://www.five-startechnology.com/fonts/COPRGTB.TTF');
+}
+#fontface1{font-family : Font1; padding : 10px; margin : 0 auto; text-align : center; font-size : 30px; line-height : 1.3em}
+p{font-family : Font1;}
+#fontface2{font-family : Font2; }
+.Font {
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+	color: #FFF;
+}
+h1 {
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+	font-size: 18px;
+	color: #FFF;
+}
+p {
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+	font-size: 12px;
+}
+a:link {
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+	color: #FFF;
+}
+a:visited {
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+	color: #903;
+}
+a:hover {
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+	color: #600;
+}
+a:active {
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+}
+table tr td div a {
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+}
+.Toplogo {
+	background-image: url(Images/toplogo.png);
+	background-attachment: fixed;
+	background-repeat: repeat-y;
+}
+.Sides {
+	background-color: #666;
+	background-repeat: repeat;
+	background-attachment: fixed;
+	font-family: "Copperplate Gothic Light", "Copperplate Gothic Bold";
+}
+.Main {
+	background-image: url(Images/mainpg.png);
+}
+section{
+	background-color: #666;
+	opacity: 0.3;
+	filter: alpha(opacity=30); /* For IE8 and earlier */
+}
